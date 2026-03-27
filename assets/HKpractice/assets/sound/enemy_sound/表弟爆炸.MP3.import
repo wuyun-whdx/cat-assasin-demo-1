@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/表弟爆炸.MP3-fb0946cde441ffa0f9baf18d0b1a593d.mp3str"
+
+[deps]
+
+source_file="res://assets/sound/enemy_sound/表弟爆炸.MP3"
+dest_files=[ "res://.import/表弟爆炸.MP3-fb0946cde441ffa0f9baf18d0b1a593d.mp3str" ]
+
+[params]
+
+loop=false
+loop_offset=0

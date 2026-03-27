@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/敌人死亡.MP3-15d919b1ece2ae1b6aa7940eb49643f3.mp3str"
+
+[deps]
+
+source_file="res://assets/sound/other_sound/敌人死亡.MP3"
+dest_files=[ "res://.import/敌人死亡.MP3-15d919b1ece2ae1b6aa7940eb49643f3.mp3str" ]
+
+[params]
+
+loop=false
+loop_offset=0

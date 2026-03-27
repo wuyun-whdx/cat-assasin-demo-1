@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/苍绿之径战斗.mp3-67a0c0e0770314bb3bec7d345bd2c3e4.mp3str"
+
+[deps]
+
+source_file="res://assets/sound/fight_sound/苍绿之径战斗.mp3"
+dest_files=[ "res://.import/苍绿之径战斗.mp3-67a0c0e0770314bb3bec7d345bd2c3e4.mp3str" ]
+
+[params]
+
+loop=true
+loop_offset=0

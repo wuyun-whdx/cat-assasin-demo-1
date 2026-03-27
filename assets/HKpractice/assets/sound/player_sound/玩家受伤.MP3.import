@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/玩家受伤.MP3-d8944a63d4deb9dab369fe3f3d167443.mp3str"
+
+[deps]
+
+source_file="res://assets/sound/player_sound/玩家受伤.MP3"
+dest_files=[ "res://.import/玩家受伤.MP3-d8944a63d4deb9dab369fe3f3d167443.mp3str" ]
+
+[params]
+
+loop=false
+loop_offset=0

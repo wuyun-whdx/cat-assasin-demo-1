@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/上吼.MP3-0ac2c73f960fb1fd02e036563125168d.mp3str"
+
+[deps]
+
+source_file="res://assets/sound/player_sound/上吼.MP3"
+dest_files=[ "res://.import/上吼.MP3-0ac2c73f960fb1fd02e036563125168d.mp3str" ]
+
+[params]
+
+loop=false
+loop_offset=0

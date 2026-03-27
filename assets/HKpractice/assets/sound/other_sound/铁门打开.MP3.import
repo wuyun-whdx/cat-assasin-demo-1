@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/铁门打开.MP3-ca13b2fcd96febe2624f09c46f92e480.mp3str"
+
+[deps]
+
+source_file="res://assets/sound/other_sound/铁门打开.MP3"
+dest_files=[ "res://.import/铁门打开.MP3-ca13b2fcd96febe2624f09c46f92e480.mp3str" ]
+
+[params]
+
+loop=false
+loop_offset=0

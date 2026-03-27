@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/黑波.MP3-ea29d1f060f8c02f9b7b5ed79e4b3a87.mp3str"
+
+[deps]
+
+source_file="res://assets/sound/player_sound/黑波.MP3"
+dest_files=[ "res://.import/黑波.MP3-ea29d1f060f8c02f9b7b5ed79e4b3a87.mp3str" ]
+
+[params]
+
+loop=false
+loop_offset=0

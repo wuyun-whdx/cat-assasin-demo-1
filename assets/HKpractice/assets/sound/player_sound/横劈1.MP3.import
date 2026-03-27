@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/横劈1.MP3-3c9801b6b909331e42f71f29f8f4bedb.mp3str"
+
+[deps]
+
+source_file="res://assets/sound/player_sound/横劈1.MP3"
+dest_files=[ "res://.import/横劈1.MP3-3c9801b6b909331e42f71f29f8f4bedb.mp3str" ]
+
+[params]
+
+loop=false
+loop_offset=0

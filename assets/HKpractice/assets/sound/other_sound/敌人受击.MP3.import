@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/敌人受击.MP3-6df297fa4aff5e81061d334174635df8.mp3str"
+
+[deps]
+
+source_file="res://assets/sound/other_sound/敌人受击.MP3"
+dest_files=[ "res://.import/敌人受击.MP3-6df297fa4aff5e81061d334174635df8.mp3str" ]
+
+[params]
+
+loop=false
+loop_offset=0

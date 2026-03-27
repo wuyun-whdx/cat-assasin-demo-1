@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/敌人僵直.MP3-c3daddda40c7f8529e86cac336700ac0.mp3str"
+
+[deps]
+
+source_file="res://assets/sound/other_sound/敌人僵直.MP3"
+dest_files=[ "res://.import/敌人僵直.MP3-c3daddda40c7f8529e86cac336700ac0.mp3str" ]
+
+[params]
+
+loop=false
+loop_offset=0

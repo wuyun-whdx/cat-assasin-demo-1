@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://c11qbbmf8fi4u"]
+
+[ext_resource type="Script" uid="uid://exgv2pipa4kk" path="res://entities/enemies/enemy_1.gd" id="1_g0x22"]
+[ext_resource type="Texture2D" uid="uid://dvqrujqm2en1" path="res://assets/assets/boss/表弟站立.png" id="1_i3l3x"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g0x22"]
+atlas = ExtResource("1_i3l3x")
+region = Rect2(0, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0yfxq"]
+atlas = ExtResource("1_i3l3x")
+region = Rect2(128, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1n511"]
+atlas = ExtResource("1_i3l3x")
+region = Rect2(256, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2icl4"]
+atlas = ExtResource("1_i3l3x")
+region = Rect2(384, 0, 128, 128)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_c0rnx"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g0x22")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0yfxq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1n511")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2icl4")
+}],
+"loop": true,
+"name": &"icon",
+"speed": 5.0
+}]
+
+[node name="enemy1" type="CharacterBody2D" unique_id=951173341]
+collision_layer = 4
+script = ExtResource("1_g0x22")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=973931282]
+polygon = PackedVector2Array(-6, 16, -6, -8, 6, -8, 6, 16)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=169261211]
+sprite_frames = SubResource("SpriteFrames_c0rnx")
+animation = &"icon"
+autoplay = "icon"
+frame_progress = 0.8477063

@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/表弟下戳.MP3-1972f500bb48f025570bdbf72b36b2bf.mp3str"
+
+[deps]
+
+source_file="res://assets/sound/enemy_sound/表弟下戳.MP3"
+dest_files=[ "res://.import/表弟下戳.MP3-1972f500bb48f025570bdbf72b36b2bf.mp3str" ]
+
+[params]
+
+loop=false
+loop_offset=0

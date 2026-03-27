@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/回血蓄力.MP3-a8304e8f75fa11b7443fd18613e2a359.mp3str"
+
+[deps]
+
+source_file="res://assets/sound/player_sound/回血蓄力.MP3"
+dest_files=[ "res://.import/回血蓄力.MP3-a8304e8f75fa11b7443fd18613e2a359.mp3str" ]
+
+[params]
+
+loop=false
+loop_offset=0

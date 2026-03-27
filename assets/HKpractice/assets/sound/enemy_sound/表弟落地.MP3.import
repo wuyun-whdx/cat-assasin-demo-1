@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/表弟落地.MP3-ab134c68767e0843e3b8d9a70a472f67.mp3str"
+
+[deps]
+
+source_file="res://assets/sound/enemy_sound/表弟落地.MP3"
+dest_files=[ "res://.import/表弟落地.MP3-ab134c68767e0843e3b8d9a70a472f67.mp3str" ]
+
+[params]
+
+loop=false
+loop_offset=0
